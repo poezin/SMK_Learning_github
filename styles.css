@@ -1,0 +1,45 @@
+h1{
+    text-align: center;
+    color: white;
+}
+
+h2{
+    text-align: center;
+    color: blue;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 10px;
+    margin: 20px;
+}
+
+nav a:hover{
+    background-color: blue;
+
+}
+
+.p1{
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+
+#p2{
+    background-color: brown;
+    text-align: justify;
+}
+
+#textdoc{
+    text-align: justify;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    font-variant: small-caps;
+}
